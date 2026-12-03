@@ -2,6 +2,12 @@
 
 # AIPHONE13MIN
 
+![demo](docs/demo-de.gif)
+
+![screenshot](docs/screenshot-de.png)
+
+*Simulierte Vorschau: echte Screenshots nur von einem iPhone.*
+
 Vollständig lokaler Sprachassistent für das iPhone 13 mini. Erstes SwiftUI-MVP mit:
 
 - Aufnahme aus der UI;
@@ -38,11 +44,5 @@ Kein HTTP-Request, kein Tracking, keine Remote-Logs, keine API-Keys im Code. Das
 
 MIT — siehe `LICENSE`.
 
-
-![demo](docs/demo-de.gif)
-
-![screenshot](docs/screenshot-de.png)
-
-*Simulierte Vorschau: echte Screenshots nur von einem iPhone.*
 
 <p align="center">BoduareLabs ©</p>
