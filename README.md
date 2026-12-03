@@ -1,33 +1,48 @@
+🇬🇧 **English** · [🇮🇹 Italiano](README.it.md) · [🇪🇸 Español](README.es.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md)
+
 # AIPHONE13MIN
 
-Assistente vocale iOS completamente locale per iPhone 13 mini. Primo MVP SwiftUI con:
+Fully local voice assistant for iPhone 13 mini. First SwiftUI MVP with:
 
-- registrazione dalla UI;
-- riconoscimento vocale Apple in modalità `requiresOnDeviceRecognition`;
-- sintesi vocale italiana locale;
-- nessun server, nessun cloud e nessuna API esterna;
-- struttura pronta per integrare un LLM Core ML o MLX.
+- recording from the UI;
+- Apple speech recognition in `requiresOnDeviceRecognition` mode;
+- local Italian voice synthesis;
+- no servers, no cloud, no external APIs;
+- structure ready to plug in a Core ML or MLX LLM.
 
-## Importante
+## Important
 
-Apple Speech può rifiutare il percorso on-device su modelli/installazioni linguistiche o configurazioni non supportate. L'app mostra un errore e non effettua fallback a riconoscimento cloud perché `requiresOnDeviceRecognition` è forzato.
+Apple Speech may refuse the on-device path on unsupported models, language installs or configurations. The app shows an error and does not fall back to cloud recognition because `requiresOnDeviceRecognition` is enforced.
 
-## Aprire il progetto
+## Opening the project
 
-Il pacchetto source è inizializzato, ma richiede Xcode per creare il `.xcodeproj` completo:
+The source package is initialized, but it requires Xcode to create the full `.xcodeproj`:
 
-1. Apri Xcode su macOS.
-2. Crea un nuovo progetto iOS App chiamato `AIPHONE13MIN`, Bundle ID personale.
-3. Seleziona SwiftUI e iOS 17+.
-4. Copia i file da `AIPHONE13MIN/Shared/` nelle cartelle del progetto Xcode.
-5. Attiva Signing & Capabilities → Automaticamente gestisci firma.
-6. Collega e seleziona iPhone 13 mini come destinazione.
-7. Installa lingua italiana per iOS in Impostazioni → Siri e Ricerche o tastiera se necessario.
+1. Open Xcode on macOS.
+2. Create a new iOS App project named `AIPHONE13MIN`, personal Bundle ID.
+3. Select SwiftUI and iOS 17+.
+4. Copy the files from `AIPHONE13MIN/Shared/` into the Xcode project folders.
+5. Enable Signing & Capabilities → Automatically manage signing.
+6. Connect and select iPhone 13 mini as destination.
+7. Install the Italian language for iOS in Settings → Siri & Search or keyboard if needed.
 
-## Prossima integrazione
+## Next integration
 
-L'MVP restituisce come risposta una ripetizione della trascrizione. Per trasformarlo in un vero LLM locale serve integrare un engine `MLX`/Core ML e un modello da 1–3B parametri quantizzato, verificato per iOS e per i limiti dei 4 GB circa di memoria dell'iPhone 13 mini. Nessun modello è incluso perché i pesi richiedono una licenza, verifica e conversione specifiche.
+The MVP answers by repeating the transcription. To turn it into a real local LLM you need to integrate an `MLX`/Core ML engine and a quantized 1–3B-parameter model verified for iOS and the iPhone 13 mini's ~4 GB memory limits. No model is included because weights require specific licensing, verification and conversion.
 
 ## Privacy
 
-Nessuna richiesta HTTP, traccia, log remoto o chiave API è presente nel codice. Il dispositivo può registrare solo dopo il permesso esplicito.
+No HTTP requests, tracking, remote logs or API keys exist in the code. The device records only after explicit permission.
+
+## License
+
+MIT — see `LICENSE`.
+
+
+![demo](docs/demo-en.gif)
+
+![screenshot](docs/screenshot-en.png)
+
+*Simulated preview: real screenshots only from an iPhone.*
+
+<p align="center">BoduareLabs ©</p>
