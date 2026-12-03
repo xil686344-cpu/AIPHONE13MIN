@@ -2,6 +2,12 @@
 
 # AIPHONE13MIN
 
+![demo](docs/demo-it.gif)
+
+![screenshot](docs/screenshot-it.png)
+
+*Anteprima simulata: screenshot veri solo da iPhone.*
+
 Assistente vocale iOS completamente locale per iPhone 13 mini. Primo MVP SwiftUI con:
 
 - registrazione dalla UI;
@@ -37,11 +43,5 @@ Nessuna richiesta HTTP, traccia, log remoto o chiave API è presente nel codice.
 ## Licenza
 
 MIT — vedi `LICENSE`.
-
-![demo](docs/demo-it.gif)
-
-![screenshot](docs/screenshot-it.png)
-
-*Anteprima simulata: screenshot veri solo da iPhone.*
 
 <p align="center">BoduareLabs ©</p>
